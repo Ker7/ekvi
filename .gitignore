@@ -1,1 +1,29 @@
 .idea/
+
+# Bedrock
+vendor/
+web/wp/
+web/app/plugins/
+web/app/mu-plugins/
+web/app/upgrade/
+web/app/uploads/
+web/app/debug.log
+
+# Sage theme build artifacts & cache
+web/app/themes/ekvilibrist/public/
+web/app/themes/ekvilibrist/storage/
+web/app/themes/ekvilibrist/vendor/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
